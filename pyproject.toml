@@ -1,7 +1,7 @@
 [project]
 name = "riskcal"
 version = "1.2.0"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 description = "Compute f-DP trade-off curves and calibrate differentially private algorithms to operational privacy risk measures"
 authors = [
     {name = "Bogdan Kulynych", email = "bogdan@kulyny.ch"},
@@ -16,8 +16,8 @@ classifiers = [
   "Intended Audience :: Science/Research",
 ]
 dependencies = [
-    "dp-accounting==0.4.4",
-    "scipy==1.11.3",
+    "dp-accounting~=0.5",
+    "scipy~=1.16",
 ]
 
 [project.urls]
